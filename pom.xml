@@ -37,6 +37,11 @@
         <commons-collections4.version>4.5.0</commons-collections4.version>
         <hutool.version>5.8.42</hutool.version>
         <guava.version>33.5.0-jre</guava.version>
+        <mapstruct.version>1.7.0.Beta2</mapstruct.version>
+        <!-- 数据缓存(redis) -->
+        <spring-boot-starter-data-redis.version>4.0.7</spring-boot-starter-data-redis.version>
+        <!-- 数据缓存(caffine) -->
+        <caffeine.version>3.2.4</caffeine.version>
         <!-- 数据访问 -->
         <mybatis-plus.version>3.5.16</mybatis-plus.version>
         <mysql-connector.version>9.5.0</mysql-connector.version>
@@ -127,6 +132,28 @@
                 <version>${guava.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>org.mapstruct</groupId>
+                <artifactId>mapstruct</artifactId>
+                <version>${mapstruct.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.mapstruct</groupId>
+                <artifactId>mapstruct-processor</artifactId>
+                <version>${mapstruct.version}</version>
+            </dependency>
+            <!-- redis访问 -->
+            <dependency>
+                    <groupId>org.springframework.boot</groupId>
+                    <artifactId>spring-boot-starter-data-redis</artifactId>
+                <version>${spring-boot-starter-data-redis.version.version}</version>
+            </dependency>
+            <!-- caffine访问 -->
+            <dependency>
+                <groupId>com.github.ben-manes.caffeine</groupId>
+                <artifactId>caffeine</artifactId>
+                <version>${caffeine.version}</version>
+            </dependency>
             <!-- 数据访问 -->
             <dependency>
                 <groupId>com.baomidou</groupId>
